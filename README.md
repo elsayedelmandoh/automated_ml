@@ -59,12 +59,6 @@ The AutoML model follows a structured workflow and provides a user-friendly inte
 
 Contributions are welcome! If you have suggestions, improvements, or additional content to contribute, feel free to open issues, submit pull requests, or provide feedback. 
 
-[![GitHub watchers](https://img.shields.io/github/watchers/elsayedelmandoh/automated_ml.svg?style=social&label=Watch)](https://GitHub.com/elsayedelmandoh/automated_ml/watchers/?WT.mc_id=academic-105485-koreyst)
-[![GitHub forks](https://img.shields.io/github/forks/elsayedelmandoh/automated_ml.svg?style=social&label=Fork)](https://GitHub.com/elsayedelmandoh/automated_ml/network/?WT.mc_id=academic-105485-koreyst)
-[![GitHub stars](https://img.shields.io/github/stars/elsayedelmandoh/automated_ml.svg?style=social&label=Star)](https://GitHub.com/elsayedelmandoh/automated_ml/stargazers/?WT.mc_id=academic-105485-koreyst)
-
 ## Author
 
-developed by
-
-* elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+elsayed elmandoh - AI Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
