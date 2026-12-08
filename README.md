@@ -1,5 +1,7 @@
 # Automated Machine Learning Model
 
+**Live demo:** https://elsayedelmandoh-automated-ml.hf.space
+
 This project is an end-to-end automated machine learning (AutoML) model that streamlines the process of data acquisition, preprocessing, building, comparison, evaluating, testing, visualizing and saving machine learning models for both classification and regression tasks. It is designed to help users with minimal data science expertise quickly go from raw data to a well-performing machine learning model.
 
 ## Table of Contents
